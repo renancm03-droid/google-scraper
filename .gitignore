@@ -1,0 +1,21 @@
+# Histórico original do kit (vzbaggio/google-maps-scraper-kit), guardado só localmente
+.kit-upstream.git/
+
+# Ambiente Python e cache
+.venv/
+__pycache__/
+*.pyc
+
+# Segredos
+.env
+
+# Resultados de buscas (dados de empresas/contatos — nunca subir)
+*.csv
+results-*.json
+output/
+out/
+data/
+
+# Sistema
+.DS_Store
+Thumbs.db
