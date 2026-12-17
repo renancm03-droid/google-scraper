@@ -35,6 +35,16 @@ curl.exe http://localhost:8080/api/v1/jobs     # deve responder (null ou [])
 
 Abra http://localhost:8080 no navegador.
 
+### Atalho na Área de Trabalho
+
+`ferramentas/abrir-google-scraper.ps1` abre o Docker Desktop se estiver fechado, espera o scraper
+subir e abre http://localhost:8080. Para criar um atalho com o ícone `ferramentas/google-scraper.ico`,
+aponte-o para:
+
+```
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File "<caminho>\ferramentas\abrir-google-scraper.ps1"
+```
+
 ### Busca pelo terminal
 
 ```powershell
